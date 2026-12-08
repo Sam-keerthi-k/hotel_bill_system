@@ -58,7 +58,7 @@ function Login({onOk}){
   if(u.trim()===c.user&&h===c.hash){lset('lock',{n:0,t:0});sessionStorage.setItem('sess',JSON.stringify(Date.now()));onOk()}
   else{const n=lock.n+1;lset('lock',{n:n>=5?0:n,t:n>=5?Date.now()+60000:0});setErr('Wrong username or password.')}};
  return<div className="login"><form className="card loginbox" onSubmit={submit}>
-  <div className="logo">சு</div><h1>Hotel Sumathi</h1><p className="muted">Sign in to manage billing and the menu</p>
+  <div className="logo">சு</div><h1>Selvan Hotel</h1><p className="muted">Sign in to manage billing and the menu</p>
   <label>Username<input value={u} onChange={e=>setU(e.target.value)} autoComplete="username"/></label>
   <label>Password<div className="pw"><input type={show?'text':'password'} value={p} onChange={e=>setP(e.target.value)} autoComplete="current-password"/>
    <button type="button" className="icon" onClick={()=>setShow(!show)}>{show?<EyeOff size={18}/>:<Eye size={18}/>}</button></div></label>
